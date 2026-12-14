@@ -17,6 +17,8 @@ Eight guided, AP-level physics missions built on the first images from NASA's Na
 | `core.js` | Mission engine: checks, patches, save/load, lab reports |
 | `m-*.js` | One file per mission |
 | `teacher.js` | The password-locked answer key |
+| `roman-explainer.mp4` | The 5-minute briefing video on the home page (720p, 9 MB) |
+| `roman-explainer-poster.jpg` | The video's cover image |
 | `.nojekyll` | Tells GitHub Pages to serve the files as they are |
 
 ## Notes
